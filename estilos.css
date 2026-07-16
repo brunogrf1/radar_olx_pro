@@ -1,0 +1,30 @@
+/* Efeito Roxo Platinado para anúncios na listagem */
+.destaque-roxo-platinado {
+border: 3px solid #9B30FF !important;
+box-shadow: 0px 0px 20px rgba(155, 48, 255, 0.6) !important;
+border-radius: 8px !important;
+transition: all 0.3s ease-in-out;
+position: relative;
+}
+/* Etiqueta flutuante de "Achado" */
+.etiqueta-achado {
+position: absolute;
+top: -10px;
+right: -10px;
+background: linear-gradient(135deg, #E5E4E2, #9B30FF);
+color: white;
+padding: 5px 10px;
+border-radius: 20px;
+font-weight: bold;
+z-index: 100;
+}
+/* Caixa de Justificativa dentro da página do anúncio */
+.caixa-justificativa {
+background-color: #f8f0ff;
+border-left: 5px solid #9B30FF;
+padding: 15px;
+margin: 20px 0;
+border-radius: 0 8px 8px 0;
+font-family: Arial, sans-serif;
+}
+.caixa-justificativa h3 { color: #9B30FF; margin-top: 0; }
