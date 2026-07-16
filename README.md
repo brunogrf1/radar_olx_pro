@@ -1,10 +1,10 @@
-# 🔍 Radar de Usados PRO - OLX
+# Radar de Usados PRO - OLX
 
 Uma extensão para Google Chrome desenvolvida em JavaScript (Manifest V3) que analisa anúncios na OLX em tempo real, calcula a média de mercado e destaca visualmente as melhores ofertas.
 
 ---
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
  Cálculo Automático de Média Determina o preço médio dos produtos visíveis na listagem.
  Filtro Anti-Defeito Identifica termos como quebrado, defeito, peças para ignorar produtos danificados.
@@ -14,7 +14,7 @@ Uma extensão para Google Chrome desenvolvida em JavaScript (Manifest V3) que an
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
  JavaScript (ES6+)
  HTML5  CSS3
@@ -22,13 +22,3 @@ Uma extensão para Google Chrome desenvolvida em JavaScript (Manifest V3) que an
    `chrome.storage`
    `chrome.notifications`
    `chrome.runtime`
-
----
-
-## 📦 Como Instalar e Rodar no Navegador
-
-Como esta extensão está em desenvolvimento, siga o passo a passo para instalação manual
-
-1. Faça o download ou clone este repositório
-   ```bash
-   git clone [httpsgithub.comSEU-USUARIOradar-olx-pro.git](httpsgithub.comSEU-USUARIOradar-olx-pro.git)
